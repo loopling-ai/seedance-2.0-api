@@ -351,6 +351,27 @@ At 720p a second costs <!-- prices:start rate model=seedance-2.0 resolution=720p
 
 Yes. From Python, send `POST /v1/video/generations` with `"model": "seedance-2.0"` and poll the id it returns: the [Python quickstart](#python) above is the whole script. In ComfyUI, the loopling Video nodes ([comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video)) list all three in their model dropdown and run on the same API key.
 
+### Can I use code written for the official Seedance 2.0 API?
+
+Yes. Change the address and the key. The model's name and the rest of the request stay.
+
+```bash
+curl https://loopling.ai/api/v3/contents/generations/tasks \
+  -H "Authorization: Bearer $LOOPLING_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "seedance-2-0-260128",
+    "content": [
+      {"type": "text", "text": "A paper lantern drifting over a night harbour, slow dolly in"}
+    ],
+    "resolution": "720p",
+    "ratio": "16:9",
+    "duration": 8
+  }'
+```
+
+Read the task at the same path with its `id` at the end, until `status` is `succeeded`. The clip is at `content.video_url`. As pasted: 8 seconds at 720p, <!-- prices:start cost model=seedance-2.0 resolution=720p seconds=8 -->$0.94<!-- prices:end -->. What it reads and what it refuses: [Seedance format](https://loopling.ai/developers/docs/seedance-format).
+
 ### Can I use my OpenAI SDK or OpenRouter code with Seedance 2.0?
 
 Yes. Change three lines: the address, the key and the model.
