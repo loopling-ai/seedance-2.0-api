@@ -1,0 +1,37 @@
+// Text to video on Seedance 2.0. Needs LOOPLING_API_KEY and Node 18 or later.
+import fs from 'node:fs'
+
+const API = 'https://loopling.ai/v1/video/generations'
+const key = process.env.LOOPLING_API_KEY
+if (!key) throw new Error('Set LOOPLING_API_KEY first.')
+const headers = { Authorization: `Bearer ${key}` }
+
+// 1. Submit
+const res = await fetch(API, {
+  method: 'POST',
+  headers: { ...headers, 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    model: 'seedance-2.0',
+    prompt: 'At dawn on a misty lake, an old fisherman hauls a net into his wooden boat; the camera pushes in slowly from the bow. Lapping water and creaking oars.',
+    aspect_ratio: '16:9',
+    resolution: '720p',
+    duration: 5,
+  }),
+})
+const generation = await res.json()
+if (!res.ok) throw new Error(generation.error?.message ?? `HTTP ${res.status}`)
+
+// 2. Poll every 5 seconds
+let gen
+for (;;) {
+  const poll = await fetch(`${API}/${generation.id}`, { headers })
+  gen = await poll.json()
+  if (!poll.ok) throw new Error(gen.error?.message ?? `HTTP ${poll.status}`)
+  if (gen.status === 'succeeded') break
+  if (gen.status === 'failed' || gen.status === 'cancelled') throw new Error(gen.error?.message ?? gen.status)
+  await new Promise((r) => setTimeout(r, 5000))
+}
+
+// 3. Download. The link is valid for 7 days.
+const file = await fetch(gen.video.url)
+await fs.promises.writeFile('fisherman.mp4', Buffer.from(await file.arrayBuffer()))
