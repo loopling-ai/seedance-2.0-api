@@ -1,6 +1,6 @@
 # Seedance 2.0 API
 
-Seedance 2.0 costs <!-- prices:start line model=seedance-2.0 -->$0.0541 a second at 480p, $0.1164 at 720p, $0.2881 at 1080p and $0.5987 at 4K<!-- prices:end -->, pay as you go, audio included. Seedance 2.0 Fast costs <!-- prices:start line model=seedance-2.0-fast -->$0.0433 a second at 480p and $0.0931 at 720p<!-- prices:end -->, and Seedance 2.0 Mini <!-- prices:start line model=seedance-2.0-mini -->$0.0270 a second at 480p and $0.0582 at 720p<!-- prices:end -->. All three are 23% below official pay as you go, 29% from $5,000 of top-ups in 30 days.
+Seedance 2.0 costs <!-- prices:start line model=seedance-2.0 -->$0.0541 a second at 480p, $0.1164 at 720p, $0.2881 at 1080p and $0.5987 at 4K<!-- prices:end -->, pay as you go, audio included. Seedance 2.0 Fast costs <!-- prices:start line model=seedance-2.0-fast -->$0.0375 a second at 480p and $0.0810 at 720p<!-- prices:end -->, and Seedance 2.0 Mini <!-- prices:start line model=seedance-2.0-mini -->$0.0270 a second at 480p and $0.0582 at 720p<!-- prices:end -->. Seedance 2.0 Fast is <!-- prices:start below model=seedance-2.0-fast -->33%<!-- prices:end --> below official for every account, the other two <!-- prices:start below model=seedance-2.0 -->23%<!-- prices:end --> pay as you go and <!-- prices:start below model=seedance-2.0 tier=volume_20k -->29%<!-- prices:end --> from $5,000 of top-ups in 30 days.
 
 **Same model. Less per second.**
 Seedance 2.0, 2.0 Fast and 2.0 Mini by REST API: text, frames or references in, an MP4 with sound out, up to 15 seconds a clip and up to 4K. One key, three calls.
@@ -19,10 +19,10 @@ Footage: ByteDance, who makes the model. The still is theirs and is not covered 
 | Model | `model` | 480p | 720p | 1080p | 4K | Length |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | Seedance 2.0 | `seedance-2.0` | $0.0541 | $0.1164 | $0.2881 | $0.5987 | 4–15 s |
-| Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0433 | $0.0931 | – | – | 4–15 s |
+| Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0375 | $0.0810 | – | – | 4–15 s |
 | Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 | $0.0582 | – | – | 4–15 s |
 
-US dollars per second of video, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 26, 2026.
+US dollars per second of video, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
 <!-- prices:end -->
 
 Text to video and image to video cost the same. A failed clip costs nothing.
@@ -36,12 +36,12 @@ With volume, every second costs less:
 | Seedance 2.0 | 720p | $0.1164 | $0.1118 | $0.1073 |
 | Seedance 2.0 | 1080p | $0.2881 | $0.2769 | $0.2656 |
 | Seedance 2.0 | 4K | $0.5987 | $0.5754 | $0.5520 |
-| Seedance 2.0 Fast | 480p | $0.0433 | $0.0416 | $0.0399 |
-| Seedance 2.0 Fast | 720p | $0.0931 | $0.0895 | $0.0858 |
+| Seedance 2.0 Fast | 480p | $0.0375 | $0.0375 | $0.0375 |
+| Seedance 2.0 Fast | 720p | $0.0810 | $0.0810 | $0.0810 |
 | Seedance 2.0 Mini | 480p | $0.0270 | $0.0260 | $0.0249 |
 | Seedance 2.0 Mini | 720p | $0.0582 | $0.0559 | $0.0536 |
 
-US dollars per second of video, by what the account paid in top-ups in the last 30 days. From [`/v1/models`](https://loopling.ai/v1/models), read on December 26, 2026.
+US dollars per second of video, by what the account paid in top-ups in the last 30 days. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
 <!-- prices:end -->
 
 The live list, no key needed:
@@ -61,10 +61,10 @@ curl https://loopling.ai/v1/models
 | 10 s | $0.55 | $1.17 | $2.89 | $5.99 |
 | 15 s | $0.82 | $1.75 | $4.33 | $8.99 |
 
-Seedance 2.0, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 26, 2026.
+Seedance 2.0, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
 <!-- prices:end -->
 
-A 10-second clip on Seedance 2.0 Fast: <!-- prices:start clip model=seedance-2.0-fast seconds=10 -->$0.44 at 480p and $0.94 at 720p<!-- prices:end -->. On Seedance 2.0 Mini: <!-- prices:start clip model=seedance-2.0-mini seconds=10 -->$0.27 at 480p and $0.59 at 720p<!-- prices:end -->. More lengths, and clips with a reference video: [docs/pricing.md](docs/pricing.md).
+A 10-second clip on Seedance 2.0 Fast: <!-- prices:start clip model=seedance-2.0-fast seconds=10 -->$0.38 at 480p and $0.81 at 720p<!-- prices:end -->. On Seedance 2.0 Mini: <!-- prices:start clip model=seedance-2.0-mini seconds=10 -->$0.27 at 480p and $0.59 at 720p<!-- prices:end -->. More lengths, and clips with a reference video: [docs/pricing.md](docs/pricing.md).
 
 By the minute, and what a reference video, an edit or an extend adds: [Seedance 2.0 API pricing](https://loopling.ai/developers/guides/seedance-2.0-api-pricing).
 
@@ -78,8 +78,8 @@ The model's maker sells it by the token: one second of a 16:9 clip takes width �
 | Seedance 2.0 | 720p | $7.00 | $0.1512 | <!-- prices:start rate model=seedance-2.0 resolution=720p -->$0.1164<!-- prices:end --> |
 | Seedance 2.0 | 1080p | $7.70 | $0.3742 | <!-- prices:start rate model=seedance-2.0 resolution=1080p -->$0.2881<!-- prices:end --> |
 | Seedance 2.0 | 4K | $4.00 | $0.7776 | <!-- prices:start rate model=seedance-2.0 resolution=4k -->$0.5987<!-- prices:end --> |
-| Seedance 2.0 Fast | 480p | $5.60 | $0.0562 | <!-- prices:start rate model=seedance-2.0-fast resolution=480p -->$0.0433<!-- prices:end --> |
-| Seedance 2.0 Fast | 720p | $5.60 | $0.1210 | <!-- prices:start rate model=seedance-2.0-fast resolution=720p -->$0.0931<!-- prices:end --> |
+| Seedance 2.0 Fast | 480p | $5.60 | $0.0562 | <!-- prices:start rate model=seedance-2.0-fast resolution=480p -->$0.0375<!-- prices:end --> |
+| Seedance 2.0 Fast | 720p | $5.60 | $0.1210 | <!-- prices:start rate model=seedance-2.0-fast resolution=720p -->$0.0810<!-- prices:end --> |
 | Seedance 2.0 Mini | 480p | $3.50 | $0.0352 | <!-- prices:start rate model=seedance-2.0-mini resolution=480p -->$0.0270<!-- prices:end --> |
 | Seedance 2.0 Mini | 720p | $3.50 | $0.0756 | <!-- prices:start rate model=seedance-2.0-mini resolution=720p -->$0.0582<!-- prices:end --> |
 
@@ -97,7 +97,7 @@ Official prices read December 24, 2026, for a clip with no reference video. On l
 
 - **1080p or 4K:** `seedance-2.0`. The other two stop at 720p.
 - **The lowest price per second:** `seedance-2.0-mini`, <!-- prices:start rate model=seedance-2.0-mini resolution=720p -->$0.0582<!-- prices:end --> at 720p.
-- **In between:** `seedance-2.0-fast`, <!-- prices:start rate model=seedance-2.0-fast resolution=720p -->$0.0931<!-- prices:end --> at 720p, against <!-- prices:start rate model=seedance-2.0 resolution=720p -->$0.1164<!-- prices:end --> on Seedance 2.0.
+- **In between:** `seedance-2.0-fast`, <!-- prices:start rate model=seedance-2.0-fast resolution=720p -->$0.0810<!-- prices:end --> at 720p, against <!-- prices:start rate model=seedance-2.0 resolution=720p -->$0.1164<!-- prices:end --> on Seedance 2.0.
 
 All three take the same request: only `model` changes. Frames or references, not both in one request. Aspect ratios: `21:9`, `16:9`, `4:3`, `1:1`, `3:4`, `9:16` and `adaptive`. The prompt holds up to <!-- prices:start chars model=seedance-2.0 -->15,000<!-- prices:end --> characters.
 
@@ -277,7 +277,7 @@ if res.status_code != 202:
 print(res.json()["id"])  # poll it as in the quickstart
 ```
 
-As pasted, 5 seconds at 720p on Seedance 2.0 Fast: <!-- prices:start cost model=seedance-2.0-fast resolution=720p seconds=5 -->$0.47<!-- prices:end -->. The frame is a still we host; put your own link in its place. Leave `aspect_ratio` out and the first frame sets the shape.
+As pasted, 5 seconds at 720p on Seedance 2.0 Fast: <!-- prices:start cost model=seedance-2.0-fast resolution=720p seconds=5 -->$0.41<!-- prices:end -->. The frame is a still we host; put your own link in its place. Leave `aspect_ratio` out and the first frame sets the shape.
 
 ### Reference images in Python
 
@@ -328,7 +328,7 @@ Pay as you go, Seedance 2.0 costs <!-- prices:start line model=seedance-2.0 -->$
 
 ### How much does the Seedance 2.0 Fast API cost?
 
-Seedance 2.0 Fast costs <!-- prices:start line model=seedance-2.0-fast -->$0.0433 a second at 480p and $0.0931 at 720p<!-- prices:end -->, pay as you go. A 5-second clip costs <!-- prices:start clip model=seedance-2.0-fast seconds=5 -->$0.22 at 480p and $0.47 at 720p<!-- prices:end -->.
+Seedance 2.0 Fast costs <!-- prices:start line model=seedance-2.0-fast -->$0.0375 a second at 480p and $0.0810 at 720p<!-- prices:end -->, pay as you go. A 5-second clip costs <!-- prices:start clip model=seedance-2.0-fast seconds=5 -->$0.19 at 480p and $0.41 at 720p<!-- prices:end -->.
 
 ### How much does the Seedance 2.0 Mini API cost?
 
@@ -340,11 +340,11 @@ It is <!-- prices:start below model=seedance-2.0 tier=volume_20k -->29%<!-- pric
 
 ### What does a minute of Seedance 2.0 cost?
 
-It costs <!-- prices:start cost model=seedance-2.0 resolution=720p seconds=15 clips=4 -->$7.00<!-- prices:end --> at 720p and <!-- prices:start cost model=seedance-2.0 resolution=1080p seconds=15 clips=4 -->$17.32<!-- prices:end --> at 1080p, as four clips of 15 seconds. At 720p on Fast: <!-- prices:start cost model=seedance-2.0-fast resolution=720p seconds=15 clips=4 -->$5.60<!-- prices:end -->. On Mini: <!-- prices:start cost model=seedance-2.0-mini resolution=720p seconds=15 clips=4 -->$3.52<!-- prices:end -->.
+It costs <!-- prices:start cost model=seedance-2.0 resolution=720p seconds=15 clips=4 -->$7.00<!-- prices:end --> at 720p and <!-- prices:start cost model=seedance-2.0 resolution=1080p seconds=15 clips=4 -->$17.32<!-- prices:end --> at 1080p, as four clips of 15 seconds. At 720p on Fast: <!-- prices:start cost model=seedance-2.0-fast resolution=720p seconds=15 clips=4 -->$4.88<!-- prices:end -->. On Mini: <!-- prices:start cost model=seedance-2.0-mini resolution=720p seconds=15 clips=4 -->$3.52<!-- prices:end -->.
 
 ### What does $10 buy?
 
-About <!-- prices:start buys model=seedance-2.0 usd=10 -->184 seconds at 480p, 85 at 720p, 34 at 1080p or 16 at 4K<!-- prices:end --> on Seedance 2.0. On Fast: <!-- prices:start buys model=seedance-2.0-fast usd=10 -->230 seconds at 480p or 107 at 720p<!-- prices:end -->. On Mini: <!-- prices:start buys model=seedance-2.0-mini usd=10 -->370 seconds at 480p or 171 at 720p<!-- prices:end -->. $10 is the smallest top-up.
+About <!-- prices:start buys model=seedance-2.0 usd=10 -->184 seconds at 480p, 85 at 720p, 34 at 1080p or 16 at 4K<!-- prices:end --> on Seedance 2.0. On Fast: <!-- prices:start buys model=seedance-2.0-fast usd=10 -->266 seconds at 480p or 123 at 720p<!-- prices:end -->. On Mini: <!-- prices:start buys model=seedance-2.0-mini usd=10 -->370 seconds at 480p or 171 at 720p<!-- prices:end -->. $10 is the smallest top-up.
 
 ### How do I get a Seedance 2.0 API key?
 
@@ -360,7 +360,7 @@ No. ByteDance has published no weights for it on its Hugging Face pages (looked 
 
 ### Seedance 2.0 or 2.5 on the API: what differs?
 
-At 720p a second costs <!-- prices:start rate model=seedance-2.0 resolution=720p -->$0.1164<!-- prices:end --> on Seedance 2.0 and <!-- prices:start rate model=seedance-2.5 resolution=720p -->$0.1779<!-- prices:end --> on Seedance 2.5; at 1080p <!-- prices:start rate model=seedance-2.0 resolution=1080p -->$0.2881<!-- prices:end --> and <!-- prices:start rate model=seedance-2.5 resolution=1080p -->$0.4378<!-- prices:end -->. Seedance 2.0 makes clips of 4–15 seconds from up to 12 references; Seedance 2.5 makes 4–30 seconds from up to 50, and can render a 480p draft first.
+At 720p a second costs <!-- prices:start rate model=seedance-2.0 resolution=720p -->$0.1164<!-- prices:end --> on Seedance 2.0 and <!-- prices:start rate model=seedance-2.5 resolution=720p -->$0.1745<!-- prices:end --> on Seedance 2.5; at 1080p <!-- prices:start rate model=seedance-2.0 resolution=1080p -->$0.2881<!-- prices:end --> and <!-- prices:start rate model=seedance-2.5 resolution=1080p -->$0.4150<!-- prices:end -->. Seedance 2.0 makes clips of 4–15 seconds from up to 12 references; Seedance 2.5 makes 4–30 seconds from up to 50, and can render a 480p draft first.
 
 ### Can I call Seedance 2.0 from Python or ComfyUI?
 
@@ -421,19 +421,19 @@ Clips carry no watermark and are kept until you delete them.
 <!-- prices:start siblings self=seedance-2.0* -->
 | Model | `model` | From, per second | Length | Code |
 | --- | --- | ---: | --- | --- |
-| PixVerse V7 | `pixverse-v7` | $0.0273 at 480p | 4–60 s | [pixverse-v7-api](https://github.com/loopling-ai/pixverse-v7-api) |
+| PixVerse V7 | `pixverse-v7` | $0.0270 at 480p | 4–60 s | [pixverse-v7-api](https://github.com/loopling-ai/pixverse-v7-api) |
 | Gemini Omni 1.2 Flash | `omni-1.2-flash` | $0.0535 at 720p | 3–15 s | [Model page](https://loopling.ai/developers/models/omni-1.2-flash) |
-| Seedance 2.6 | `seedance-2.6` | $0.1945 at 720p | 4–30 s | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) |
+| Seedance 2.6 | `seedance-2.6` | $0.1690 at 720p | 4–30 s | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) |
 | Seedance 2.6 Flash | `seedance-2.6-flash` | $0.0384 at 480p | 4–30 s | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) |
 | Muse Video 2 | `muse-video-2` | $0.0616 at 720p | 4–30 s | [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) |
 | Kling 4.5 | `kling-4.5` | $0.0377 at 480p | 3–45 s | [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) |
-| Kling 4.0 | `kling-4.0` | $0.1208 at 720p | 4–30 s | [kling-4.0-api](https://github.com/loopling-ai/kling-4.0-api) |
+| Kling 4.0 | `kling-4.0` | $0.0905 at 720p | 4–30 s | [kling-4.0-api](https://github.com/loopling-ai/kling-4.0-api) |
 | HappyWan | `happywan` | $0.0385 at 480p | 2–45 s | [happywan-api](https://github.com/loopling-ai/happywan-api) |
 | MAGI-2 | `magi-2` | $0.0616 at 1080p | 4–30 s | [magi-2-api](https://github.com/loopling-ai/magi-2-api) |
 | Seedance 2.5 Flash | `seedance-2.5-flash` | $0.0517 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
-| Seedance 2.5 | `seedance-2.5` | $0.0791 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
+| Seedance 2.5 | `seedance-2.5` | $0.0775 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
 
-All of them as ComfyUI nodes: [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video). The finished film from your script or a brief, on the same key: [loopling 1.1](https://github.com/loopling-ai/ai-film-generator-api). From [`/v1/models`](https://loopling.ai/v1/models), read on December 26, 2026.
+All of them as ComfyUI nodes: [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video). The finished film from your script or a brief, on the same key: [loopling 1.1](https://github.com/loopling-ai/ai-film-generator-api). From [`/v1/models`](https://loopling.ai/v1/models), read on December 27, 2026.
 <!-- prices:end -->
 
 Images on the same key: Google's Nano Banana 3, from a prompt or up to 14 images of yours, at 1K or 2K: [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api).
