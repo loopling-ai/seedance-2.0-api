@@ -2,8 +2,8 @@
   "$schema": "https://context7.com/schema/context7.json",
   "url": "https://context7.com/loopling-ai/seedance-2.0-api",
   "public_key": "pk_t878KgILu3GRGvbZvLB59",
-  "projectTitle": "Seedance 2.0 API",
-  "description": "Generate video with Seedance 2.0, 2.0 Fast and 2.0 Mini by REST API: 4 to 15 seconds at 480p to 4K, from text, frames or up to 12 references, with sound, extend and edit, in curl, Python and Node.",
+  "projectTitle": "Seedance 2.0 API by loopling (third-party)",
+  "description": "Seedance 2.0 API by loopling, a third-party provider: generate video with Seedance 2.0, 2.0 Fast and 2.0 Mini, 4 to 15 seconds at 480p to 4K with sound, in Python, Node.js or curl. Working code for text to video, image to video and reference images, polling a task's status and downloading the clip; what each model takes, extending and editing, and the price per second.",
   "excludeFolders": [
     "scripts",
     ".github"
