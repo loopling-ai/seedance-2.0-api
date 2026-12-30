@@ -22,7 +22,7 @@ Footage: ByteDance, who makes the model. The still is theirs and is not covered 
 | Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0375 | $0.0810 | – | – | 4–15 s |
 | Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 | $0.0582 | – | – | 4–15 s |
 
-US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 29, 2026.
+US dollars per second of video, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 30, 2026.
 <!-- prices:end -->
 
 Text to video and image to video cost the same. A failed clip costs nothing.
@@ -44,7 +44,7 @@ curl https://loopling.ai/v1/models
 | 10 s | $0.55 | $1.17 | $2.89 | $5.99 |
 | 15 s | $0.82 | $1.75 | $4.33 | $8.99 |
 
-Seedance 2.0, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 29, 2026.
+Seedance 2.0, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 30, 2026.
 <!-- prices:end -->
 
 A 10-second clip on Seedance 2.0 Fast: <!-- prices:start clip model=seedance-2.0-fast seconds=10 -->$0.38 at 480p and $0.81 at 720p<!-- prices:end -->. On Seedance 2.0 Mini: <!-- prices:start clip model=seedance-2.0-mini seconds=10 -->$0.27 at 480p and $0.59 at 720p<!-- prices:end -->. More lengths, and clips with a reference video: [docs/pricing.md](docs/pricing.md).
@@ -82,7 +82,7 @@ Official prices read December 27, 2026, for a clip with no reference video. On l
 - **The lowest price per second:** `seedance-2.0-mini`, <!-- prices:start rate model=seedance-2.0-mini resolution=720p -->$0.0582<!-- prices:end --> at 720p.
 - **In between:** `seedance-2.0-fast`, <!-- prices:start rate model=seedance-2.0-fast resolution=720p -->$0.0810<!-- prices:end --> at 720p, against <!-- prices:start rate model=seedance-2.0 resolution=720p -->$0.1164<!-- prices:end --> on Seedance 2.0.
 
-All three take the same request: only `model` changes. Frames or references, not both in one request. Aspect ratios: `21:9`, `16:9`, `4:3`, `1:1`, `3:4`, `9:16` and `adaptive`. The prompt holds up to <!-- prices:start chars model=seedance-2.0 -->15,000<!-- prices:end --> characters.
+All three take the same request: only `model` changes. Frames or references, not both in one request. Aspect ratios: `21:9`, `16:9`, `4:3`, `1:1`, `3:4`, `9:16` and `adaptive`. The prompt holds up to <!-- prices:start chars model=seedance-2.0 -->4,000<!-- prices:end --> characters.
 
 ## What it does not take
 
@@ -417,7 +417,7 @@ Clips carry no watermark and are kept until you delete them.
 | Seedance 2.5 Flash | `seedance-2.5-flash` | $0.0517 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
 | Seedance 2.5 | `seedance-2.5` | $0.0775 at 480p | 4–30 s | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) |
 
-All of them as ComfyUI nodes: [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video). The finished film from your script or a brief, on the same key: [loopling 1.1](https://github.com/loopling-ai/ai-film-generator-api). From [`/v1/models`](https://loopling.ai/v1/models), read on December 29, 2026.
+All of them as ComfyUI nodes: [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video). The finished film from your script or a brief, on the same key: [loopling 1.1](https://github.com/loopling-ai/ai-film-generator-api). From [`/v1/models`](https://loopling.ai/v1/models), read on December 30, 2026.
 <!-- prices:end -->
 
 Images on the same key: Google's Nano Banana 3, from a prompt or up to 14 images of yours, at 1K, 2K or 4K: [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api).
