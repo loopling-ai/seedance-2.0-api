@@ -1,6 +1,6 @@
-# What Seedance 2.0 costs
+# Seedance 2.0 API pricing
 
-Seedance 2.0: <!-- prices:start line model=seedance-2.0 -->$0.0541 a second at 480p, $0.1164 at 720p, $0.2881 at 1080p and $0.5987 at 4K<!-- prices:end -->. Seedance 2.0 Fast: <!-- prices:start line model=seedance-2.0-fast -->$0.0375 a second at 480p and $0.0810 at 720p<!-- prices:end -->. Seedance 2.0 Mini: <!-- prices:start line model=seedance-2.0-mini -->$0.0270 a second at 480p and $0.0582 at 720p<!-- prices:end -->. Sound included.
+loopling sells the Seedance 2.0 API pay as you go, with no subscription. Seedance 2.0: <!-- prices:start line model=seedance-2.0 -->$0.0541 a second at 480p, $0.1164 at 720p, $0.2881 at 1080p and $0.5987 at 4K<!-- prices:end -->. Seedance 2.0 Fast: <!-- prices:start line model=seedance-2.0-fast -->$0.0375 a second at 480p and $0.0810 at 720p<!-- prices:end -->. Seedance 2.0 Mini: <!-- prices:start line model=seedance-2.0-mini -->$0.0270 a second at 480p and $0.0582 at 720p<!-- prices:end -->. Sound included.
 
 ## A clip
 

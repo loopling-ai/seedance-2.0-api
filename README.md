@@ -13,7 +13,7 @@ Newer models on the same key: [Seedance 2.6](https://github.com/loopling-ai/seed
 
 Footage: ByteDance, who makes the model. The still is theirs and is not covered by this repository's MIT license.
 
-## Seedance 2.0 API price per second
+## Seedance 2.0 API pricing per second
 
 <!-- prices:start table models=seedance-2.0,seedance-2.0-fast,seedance-2.0-mini -->
 | Model | `model` | 480p | 720p | 1080p | 4K | Length |
