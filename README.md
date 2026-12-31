@@ -3,7 +3,7 @@
 loopling sells the Seedance 2.0 API pay as you go, with no subscription: <!-- prices:start line model=seedance-2.0 -->$0.0541 a second at 480p, $0.1164 at 720p, $0.2881 at 1080p and $0.5987 at 4K<!-- prices:end -->, audio included. Seedance 2.0 Fast costs <!-- prices:start line model=seedance-2.0-fast -->$0.0375 a second at 480p and $0.0810 at 720p<!-- prices:end -->, and Seedance 2.0 Mini <!-- prices:start line model=seedance-2.0-mini -->$0.0270 a second at 480p and $0.0582 at 720p<!-- prices:end -->. Seedance 2.0 Fast is <!-- prices:start below model=seedance-2.0-fast -->33%<!-- prices:end --> below the official price, the other two <!-- prices:start below model=seedance-2.0 -->23%<!-- prices:end -->.
 
 **Same model. Less per second.**
-Seedance 2.0, 2.0 Fast and 2.0 Mini by REST API: text, frames or references in, an MP4 with sound out, up to 15 seconds a clip and up to 4K. One key, three calls.
+By REST API: text, frames or references in, an MP4 with sound out, up to 15 seconds a clip and up to 4K. One key, three calls.
 
 [Get a key](https://loopling.ai/developers/keys) · [Model page](https://loopling.ai/developers/models/seedance-2.0) · [Every price](https://loopling.ai/developers/pricing) · [API docs](https://loopling.ai/developers/docs/create-video-generation)
 
@@ -53,7 +53,7 @@ By the minute, and what a reference video, an edit or an extend adds: [Seedance 
 
 ## Seedance 2.0 official API pricing, and ours
 
-The model's maker sells it by the token: one second of a 16:9 clip takes width × height × 24 ÷ 1,024 tokens, and at 480p these models render 864 × 496. In dollars per second, sound included:
+The Seedance 2.0 API costs <!-- prices:start line model=seedance-2.0 -->$0.0541 a second at 480p, $0.1164 at 720p, $0.2881 at 1080p and $0.5987 at 4K<!-- prices:end --> on loopling, against the official $0.0703, $0.1512, $0.3742 and $0.7776. The model's maker sells it by the token: one second of a 16:9 clip takes width × height × 24 ÷ 1,024 tokens, and at 480p these models render 864 × 496. In dollars per second, sound included:
 
 | Model | Size | Official, per million tokens | Official, per second | loopling, per second |
 | --- | --- | ---: | ---: | ---: |
@@ -331,7 +331,7 @@ About <!-- prices:start buys model=seedance-2.0 usd=10 -->184 seconds at 480p, 8
 
 ### How do I get a Seedance 2.0 API key?
 
-Sign in at [loopling.ai](https://loopling.ai/developers/keys) with Google or an emailed link, make one top-up, and create a key. No waitlist and no contract. Then send `"model": "seedance-2.0"` to `POST /v1/video/generations`. Step by step: [Seedance 2.0 API access](https://loopling.ai/developers/guides/seedance-2.0-api-access).
+Sign in at [loopling.ai](https://loopling.ai/developers/keys) with Google or an emailed link, make one top-up, from $10, and create a key: no waitlist and no contract. Seedance 2.0 then costs <!-- prices:start line model=seedance-2.0 -->$0.0541 a second at 480p, $0.1164 at 720p, $0.2881 at 1080p and $0.5987 at 4K<!-- prices:end -->, pay as you go. Send `"model": "seedance-2.0"` to `POST /v1/video/generations`. Step by step: [Seedance 2.0 API access](https://loopling.ai/developers/guides/seedance-2.0-api-access).
 
 ### Is the Seedance 2.0 API free?
 
