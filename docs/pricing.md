@@ -62,7 +62,7 @@ Text, frames, reference images and sounds all cost this. A failed clip costs not
 | Seedance 2.0 Mini | 480p | $0.0352 | $0.0270 | 23% |
 | Seedance 2.0 Mini | 720p | $0.0756 | $0.0582 | 23% |
 
-US dollars per second of video, audio included. Ours from [`/v1/models`](https://loopling.ai/v1/models), read on January 1, 2027; the official prices from the makers' own pages, read December 27, 2026.
+US dollars per second of video, audio included. Ours from [`/v1/models`](https://loopling.ai/v1/models), read on January 1, 2027; the official prices from the makers' own pages.
 <!-- prices:end -->
 
 ## With a reference video, an extend or an edit
@@ -83,10 +83,10 @@ US dollars per billed second with a reference video, audio included. From [`/v1/
 | --- | --- | ---: |
 | 5 s with a 10 s reference video | 5 + 10 | <!-- prices:start cost model=seedance-2.0 resolution=720p seconds=15 rate=with_video -->$1.08<!-- prices:end --> |
 | 10 s with a 3 s reference video | 10 + 7 | <!-- prices:start cost model=seedance-2.0 resolution=720p seconds=17 rate=with_video -->$1.22<!-- prices:end --> |
-| Extend by 5 s | 5 + 4 | <!-- prices:start cost model=seedance-2.0 resolution=720p seconds=9 rate=with_video -->$0.65<!-- prices:end --> |
+| Extend by 5 s | 5 | <!-- prices:start cost model=seedance-2.0 resolution=720p seconds=5 -->$0.59<!-- prices:end --> |
 | Edit a 6 s clip | 6 + 6 | <!-- prices:start cost model=seedance-2.0 resolution=720p seconds=12 rate=with_video -->$0.86<!-- prices:end --> |
 
-A reference video counts for at least two thirds of the clip, rounded up to a whole second. An extend sends the source's last 2 seconds alone, counted the same way. An edit bills the source's seconds and the result's.
+A reference video counts for at least two thirds of the clip, rounded up to a whole second. An edit bills the source's seconds and the result's. An extend bills its new seconds alone, at the price of any clip, however long the source is.
 
 ## What a budget buys
 

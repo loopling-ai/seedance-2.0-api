@@ -66,7 +66,7 @@ The Seedance 2.0 API costs <!-- prices:start line model=seedance-2.0 -->$0.0541 
 | Seedance 2.0 Mini | 480p | $3.50 | $0.0352 | <!-- prices:start rate model=seedance-2.0-mini resolution=480p -->$0.0270<!-- prices:end --> |
 | Seedance 2.0 Mini | 720p | $3.50 | $0.0756 | <!-- prices:start rate model=seedance-2.0-mini resolution=720p -->$0.0582<!-- prices:end --> |
 
-Official prices read December 27, 2026, for a clip with no reference video. On loopling there are no tokens to count: you pay per second.
+Official prices for a clip with no reference video. On loopling there are no tokens to count: you pay per second.
 
 ## Seedance 2.0, 2.0 Fast or 2.0 Mini
 
@@ -105,9 +105,16 @@ Every model's limits: [Models & pricing](https://loopling.ai/developers/docs/mod
 
 Add our MCP server, sign in with your browser, and ask for a clip in the chat, from words or from your own picture. You need no API key, only one top-up, from $10.
 
+Claude Code: run this in a terminal, then type `/mcp` in Claude Code, pick loopling and sign in.
+
 ```bash
-claude mcp add --transport http --scope user loopling https://loopling.ai/mcp  # Claude Code
-codex mcp add loopling --url https://loopling.ai/mcp  # Codex
+claude mcp add --transport http --scope user loopling https://loopling.ai/mcp
+```
+
+Codex: run this in a terminal, then sign in on the page it opens.
+
+```bash
+codex mcp add loopling --url https://loopling.ai/mcp
 ```
 
 Cursor, Gemini CLI, Claude's chat, and how to set what each may spend: [video generation MCP server](https://github.com/loopling-ai/video-generation-mcp).
@@ -118,9 +125,10 @@ You need a loopling account with one completed top-up, from $10, then a key from
 
 ### curl
 
+It submits, prints the id, reads the status every 5 seconds, then saves the MP4. After a 429, a 5xx or a lost connection it reads again. It needs `curl` and `jq`. Stopped it early? The clip is still made: [read it by its id](https://loopling.ai/developers/docs/get-video-generation).
+
 ```bash
-# 1. Submit and keep the id (jq reads the JSON).
-R=$(curl -s https://loopling.ai/v1/video/generations \
+R=$(curl -sS https://loopling.ai/v1/video/generations \
   -H "Authorization: Bearer $LOOPLING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -130,18 +138,19 @@ R=$(curl -s https://loopling.ai/v1/video/generations \
     "resolution": "720p",
     "duration": 5
   }')
-ID=$(echo "$R" | jq -r '.id // empty')
-[ -n "$ID" ] || echo "$R"
+ID=$(printf '%s' "$R" | jq -r '.id // empty')
+echo "${ID:-$R}"
 
-# 2. Poll every 5 seconds while it is queued or running.
 s=${ID:+queued}
 while [ "$s" = queued ] || [ "$s" = running ]; do
   sleep 5
-  s=$(curl -s https://loopling.ai/v1/video/generations/$ID \
-    -H "Authorization: Bearer $LOOPLING_API_KEY" | jq -r '.status // .error.message')
+  R=$(curl -sS -w '%{http_code}' https://loopling.ai/v1/video/generations/$ID \
+    -H "Authorization: Bearer $LOOPLING_API_KEY")
+  case "$R" in *429|*5??) continue ;; esac
+  s=$(printf '%s' "${R%???}" | jq -r '.error.message // .status')
+  s=${s:-running}
 done
 
-# 3. Download the MP4, or say how it ended.
 [ "$s" = succeeded ] && curl -fL https://loopling.ai/v1/video/generations/$ID/content \
   -H "Authorization: Bearer $LOOPLING_API_KEY" \
   -o fisherman.mp4
@@ -174,10 +183,14 @@ res = requests.post(
 if res.status_code != 202:
     raise SystemExit(res.text)  # the error says which field to fix
 generation_id = res.json()["id"]
+print("Submitted", generation_id)
 
 # 2. Poll every 5 seconds
 while True:
     poll = requests.get(f"{API}/{generation_id}", headers=HEADERS)
+    if poll.status_code >= 429:  # on a 429 or a 5xx, read again
+        time.sleep(5)
+        continue
     poll.raise_for_status()
     gen = poll.json()
     if gen["status"] == "succeeded":
@@ -218,11 +231,16 @@ const res = await fetch(API, {
 })
 const generation = await res.json()
 if (!res.ok) throw new Error(generation.error?.message ?? `HTTP ${res.status}`)
+console.log('Submitted', generation.id)
 
 // 2. Poll every 5 seconds
 let gen
 for (;;) {
   const poll = await fetch(`${API}/${generation.id}`, { headers })
+  if (poll.status >= 429) { // on a 429 or a 5xx, read again
+    await new Promise((r) => setTimeout(r, 5000))
+    continue
+  }
   gen = await poll.json()
   if (!poll.ok) throw new Error(gen.error?.message ?? `HTTP ${poll.status}`)
   if (gen.status === 'succeeded') break
@@ -339,7 +357,7 @@ No. You pay per second of video, from $10 of credit that never expires. A clip t
 
 ### Can I run Seedance 2.0 locally?
 
-No. ByteDance has published no weights for it on its Hugging Face pages (looked December 25, 2026), so there is no model to download. This repository holds code that calls it by API.
+No. ByteDance has published no weights for it on its Hugging Face pages, so there is no model to download. This repository holds code that calls it by API.
 
 ### Seedance 2.0 or 2.5 on the API: what differs?
 
